@@ -252,7 +252,7 @@
 
     .project {
       display: grid;
-      grid-template-columns: 76px minmax(0, 1fr) 24px;
+      grid-template-columns: minmax(0, 1fr) 24px;
       align-items: center;
       gap: 18px;
       min-height: 108px;
@@ -267,14 +267,6 @@
 
     .project:focus-visible {
       outline-offset: -4px;
-    }
-
-    .project-number {
-      color: var(--ink);
-      font-size: 28px;
-      font-weight: 600;
-      letter-spacing: -0.06em;
-      line-height: 1;
     }
 
     .project-name {
@@ -425,14 +417,9 @@
       }
 
       .project {
-        grid-template-columns: 48px minmax(0, 1fr) 20px;
+        grid-template-columns: minmax(0, 1fr) 20px;
         gap: 12px;
         min-height: 92px;
-      }
-
-      .project-number {
-        font-size: 24px;
-        text-align: center;
       }
 
       .project-name {
@@ -587,20 +574,17 @@
         </div>
 
         <div class="project-list">
-          <a class="project" href="./10-flexbox-vazifalar/04-webstart/index.html" aria-label="Open Flexbox lesson tasks">
-            <span class="project-number">01</span>
-            <span class="project-name">10-dars: Flexbox vazifalari</span>
+          <a class="project" href="./amaliyot/sayt/index.html" aria-label="Open web project">
+            <span class="project-name">Frontend amaliyoti</span>
             <span class="project-arrow" aria-hidden="true">→</span>
           </a>
 
           <a class="project" href="./ipak-yoli/index.html" aria-label="Open Ipak yo'li Tours">
-            <span class="project-number">02</span>
             <span class="project-name">Ipak yo‘li Tours</span>
             <span class="project-arrow" aria-hidden="true">→</span>
           </a>
 
           <a class="project" href="./flexbox/index.html" aria-label="Open Flexbox exercises">
-            <span class="project-number">03</span>
             <span class="project-name">Flexbox exercises</span>
             <span class="project-arrow" aria-hidden="true">→</span>
           </a>
