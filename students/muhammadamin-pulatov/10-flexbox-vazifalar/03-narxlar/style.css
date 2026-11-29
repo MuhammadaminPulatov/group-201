@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Inter, system-ui, sans-serif;
+  background: #f5f7fb;
+  color: #0b1530;
+  padding: 48px 20px;
+}
+
+.pricing {
+  max-width: 1040px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.plan {
+  flex: 1 1 260px;
+  min-height: 290px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 32px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  box-shadow: 0 8px 24px rgba(11, 21, 48, 0.06);
+}
+
+.plan.popular {
+  min-height: 340px;
+  background: #14213d;
+  color: #ffffff;
+  border-color: #14213d;
+  padding: 44px 28px;
+}
+
+.badge {
+  align-self: flex-start;
+  background: #ffb703;
+  color: #0b1530;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.price {
+  font-size: 28px;
+  font-weight: 800;
+}
+
+.desc {
+  color: #64748b;
+  line-height: 1.5;
+}
+
+.plan.popular .desc {
+  color: #c9d6f5;
+}
+
+.btn {
+  margin-top: auto;
+  text-align: center;
+  text-decoration: none;
+  background: #1f3c88;
+  color: #ffffff;
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+.plan.popular .btn {
+  background: #2ec4b6;
+  color: #0b1530;
+}
+
+.btn:focus-visible {
+  outline: 3px solid #ffb703;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 24px 12px;
+  }
+
+  .plan,
+  .plan.popular {
+    flex-basis: 100%;
+  }
+}
